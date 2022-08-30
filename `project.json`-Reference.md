@@ -1,0 +1,3 @@
+An SB3 file is actually just a ZIP file. If you unzip one, you will find `project.json`. This file contains everything necessary to run a Scratch project. It stores sprites, backdrops, code, you name it. The only thing it doesn't store is external assets. These are the images and sounds that make up a project.
+
+What I'm trying to say is that the `project.json` file is the most important in a Scratch project, therefore what Claw focuses mainly on. This page is meant to document what I've discovered about `project.json`.
